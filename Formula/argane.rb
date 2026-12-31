@@ -7,8 +7,9 @@ class Argane < Formula
 
   bottle do
     root_url "https://github.com/kkrypt0nn/homebrew-tap/releases/download/argane-1.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "4e59fa1f3aa36db2587509837d2778371d6b8aa5bbd9d7cbbf728aa6361fda87"
-    sha256 cellar: :any,                 x86_64_linux: "55f586ea1c92b3c92a4871b604cda5969b1066d50efe95c5a095151409dc35a2"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "a2242de103573bd24a1004d87d6768ac43f335de24283a0182f3669752d88a5b"
+    sha256 cellar: :any,                 x86_64_linux: "fe7b82f38377cf63acfb216489d3cc39dff0dfaf4e954ee773b3503d5d20f836"
   end
 
   depends_on "go" => :build
