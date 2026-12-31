@@ -19,7 +19,6 @@ class Argane < Formula
       -w
       -X github.com/kkrypt0nn/argane/internal/buildinfo.Version=#{version}
       -X github.com/kkrypt0nn/argane/internal/buildinfo.BuildDate=#{time.iso8601}
-      -X github.com/kkrypt0nn/argane/internal/buildinfo.GitCommit=#{tap.user}
     ].join(" ")
     system "go", "build", *std_go_args(ldflags:), "./cmd/argane/main.go"
   end
