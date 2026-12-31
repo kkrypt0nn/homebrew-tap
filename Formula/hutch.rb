@@ -27,6 +27,6 @@ class Hutch < Formula
   end
 
   test do
-    system "#{bin}/hutch", "-version"
+    system bin/"hutch", "-version"
   end
 end
